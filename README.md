@@ -7,7 +7,7 @@
 
 ### 🚀 About Me
 
-I am a software engineer and technical leader with **14+ years** of experience spanning industry and academia. I design, build, and maintain high-quality full-stack and backend systems, lead and mentor engineering talent, and drive the full software development lifecycle — from requirements and architecture through testing, deployment, and continuous improvement.
+I am a software engineer and technical leader experience spanning industry and academia. I design, build, and maintain high-quality full-stack and backend systems, lead and mentor engineering talent, and drive the full software development lifecycle — from requirements and architecture through testing, deployment, and continuous improvement.
 
 I care deeply about **scalability, performance, security, and clean engineering practices**. My work has covered production data platforms, secure software systems, microservices, and internal tools used in real enterprise environments.
 
