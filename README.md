@@ -85,9 +85,8 @@ Software supply-chain security · Vulnerability scanning · DevSecOps practices 
 
 ### 📫 Connect with Me
 
-- 📧 **Email:** jagan.reddy507@gmail.com  
-- 📱 **Phone:** +91-91607 38986  
-- 💼 Open to **Staff / Senior Software Engineer**, Platform, or technical leadership roles (Singapore preferred)
+- 📧 **Email:** jagan.reddy507@gmail.com
+- 💼 Open to **Staff / Senior Software Engineer**, Platform, or technical leadership roles or Agentic AI.
 
 ---
 
